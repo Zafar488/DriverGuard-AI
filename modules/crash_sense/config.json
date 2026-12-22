@@ -1,0 +1,7 @@
+{
+  "acceleration_threshold_ms2": 4.0,
+  "deceleration_threshold_ms2": -4.0,
+  "speed_threshold_kmh": 130.0,
+  "interval_tolerance_seconds": 2.0,
+  "event_cooldown_seconds": 10.0
+}

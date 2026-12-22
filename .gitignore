@@ -1,0 +1,51 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Model weights, enrollment data, and datasets
+/ai_models/trained_models/
+/models/
+/export/
+/checkpoints/
+/data/
+/dataset/
+/datasets/
+*.pt
+*.pth
+*.keras
+*.h5
+*.hdf5
+*.onnx
+*.tflite
+*.safetensors
+*.ckpt
+*.pb
+*.weights
+*.pkl
+*.pickle
+*.joblib
+
+# Application output
+/backend/storage/
+/assets/audio/copilot/
+/reports/
+/incidents/
+/logs/
+*.db
+*.db-*
+*.sqlite*
+*.mp4
+*.log
+*.zip
+
+# Python and Node output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+*.tsbuildinfo
